@@ -1,0 +1,181 @@
+[zh-cn]
+name = "Kavita Library Hub"
+auth = "Awa"
+descript = "Kavita Library Hub: Kavita 的 TOS 认证网关、访问审计与 webhook 事件入口；把书库/系列/章节/扫描/阅读列表/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/kavita-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[zh-hk]
+name = "Kavita Library Hub"
+auth = "Awa"
+descript = "Kavita Library Hub: Kavita 的 TOS 认证网关、访问审计与 webhook 事件入口；把书库/系列/章节/扫描/阅读列表/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/kavita-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[en-us]
+name = "Kavita Library Hub"
+auth = "Awa"
+descript = "Kavita Library Hub: TOS-authenticated gateway, access audit and webhook event bridge for Kavita. Normalizes library, series, chapter, scan, reading list, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/kavita-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[fr-fr]
+name = "Kavita Library Hub"
+auth = "Awa"
+descript = "Kavita Library Hub: TOS-authenticated gateway, access audit and webhook event bridge for Kavita. Normalizes library, series, chapter, scan, reading list, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/kavita-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[de-de]
+name = "Kavita Library Hub"
+auth = "Awa"
+descript = "Kavita Library Hub: TOS-authenticated gateway, access audit and webhook event bridge for Kavita. Normalizes library, series, chapter, scan, reading list, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/kavita-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[it-it]
+name = "Kavita Library Hub"
+auth = "Awa"
+descript = "Kavita Library Hub: TOS-authenticated gateway, access audit and webhook event bridge for Kavita. Normalizes library, series, chapter, scan, reading list, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/kavita-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[es-es]
+name = "Kavita Library Hub"
+auth = "Awa"
+descript = "Kavita Library Hub: TOS-authenticated gateway, access audit and webhook event bridge for Kavita. Normalizes library, series, chapter, scan, reading list, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/kavita-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[hu-hu]
+name = "Kavita Library Hub"
+auth = "Awa"
+descript = "Kavita Library Hub: TOS-authenticated gateway, access audit and webhook event bridge for Kavita. Normalizes library, series, chapter, scan, reading list, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/kavita-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ja-jp]
+name = "Kavita Library Hub"
+auth = "Awa"
+descript = "Kavita Library Hub: Kavita 的 TOS 认证网关、访问审计与 webhook 事件入口；把书库/系列/章节/扫描/阅读列表/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/kavita-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ko-kr]
+name = "Kavita Library Hub"
+auth = "Awa"
+descript = "Kavita Library Hub: Kavita 的 TOS 认证网关、访问审计与 webhook 事件入口；把书库/系列/章节/扫描/阅读列表/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/kavita-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pl-pl]
+name = "Kavita Library Hub"
+auth = "Awa"
+descript = "Kavita Library Hub: TOS-authenticated gateway, access audit and webhook event bridge for Kavita. Normalizes library, series, chapter, scan, reading list, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/kavita-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ru-ru]
+name = "Kavita Library Hub"
+auth = "Awa"
+descript = "Kavita Library Hub: TOS-authenticated gateway, access audit and webhook event bridge for Kavita. Normalizes library, series, chapter, scan, reading list, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/kavita-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[tr-tr]
+name = "Kavita Library Hub"
+auth = "Awa"
+descript = "Kavita Library Hub: TOS-authenticated gateway, access audit and webhook event bridge for Kavita. Normalizes library, series, chapter, scan, reading list, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/kavita-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pt-pt]
+name = "Kavita Library Hub"
+auth = "Awa"
+descript = "Kavita Library Hub: TOS-authenticated gateway, access audit and webhook event bridge for Kavita. Normalizes library, series, chapter, scan, reading list, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/kavita-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[cs-cz]
+name = "Kavita Library Hub"
+auth = "Awa"
+descript = "Kavita Library Hub: TOS-authenticated gateway, access audit and webhook event bridge for Kavita. Normalizes library, series, chapter, scan, reading list, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/kavita-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[da-dk]
+name = "Kavita Library Hub"
+auth = "Awa"
+descript = "Kavita Library Hub: TOS-authenticated gateway, access audit and webhook event bridge for Kavita. Normalizes library, series, chapter, scan, reading list, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/kavita-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nl-nl]
+name = "Kavita Library Hub"
+auth = "Awa"
+descript = "Kavita Library Hub: TOS-authenticated gateway, access audit and webhook event bridge for Kavita. Normalizes library, series, chapter, scan, reading list, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/kavita-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nb-no]
+name = "Kavita Library Hub"
+auth = "Awa"
+descript = "Kavita Library Hub: TOS-authenticated gateway, access audit and webhook event bridge for Kavita. Normalizes library, series, chapter, scan, reading list, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/kavita-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[sv-se]
+name = "Kavita Library Hub"
+auth = "Awa"
+descript = "Kavita Library Hub: TOS-authenticated gateway, access audit and webhook event bridge for Kavita. Normalizes library, series, chapter, scan, reading list, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/kavita-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[el-gr]
+name = "Kavita Library Hub"
+auth = "Awa"
+descript = "Kavita Library Hub: TOS-authenticated gateway, access audit and webhook event bridge for Kavita. Normalizes library, series, chapter, scan, reading list, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/kavita-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ro-ro]
+name = "Kavita Library Hub"
+auth = "Awa"
+descript = "Kavita Library Hub: TOS-authenticated gateway, access audit and webhook event bridge for Kavita. Normalizes library, series, chapter, scan, reading list, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/kavita-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[th-th]
+name = "Kavita Library Hub"
+auth = "Awa"
+descript = "Kavita Library Hub: TOS-authenticated gateway, access audit and webhook event bridge for Kavita. Normalizes library, series, chapter, scan, reading list, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/kavita-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[vi-vn]
+name = "Kavita Library Hub"
+auth = "Awa"
+descript = "Kavita Library Hub: TOS-authenticated gateway, access audit and webhook event bridge for Kavita. Normalizes library, series, chapter, scan, reading list, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/kavita-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[id-id]
+name = "Kavita Library Hub"
+auth = "Awa"
+descript = "Kavita Library Hub: TOS-authenticated gateway, access audit and webhook event bridge for Kavita. Normalizes library, series, chapter, scan, reading list, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/kavita-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ar-sa]
+name = "Kavita Library Hub"
+auth = "Awa"
+descript = "Kavita Library Hub: TOS-authenticated gateway, access audit and webhook event bridge for Kavita. Normalizes library, series, chapter, scan, reading list, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/kavita-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[he-il]
+name = "Kavita Library Hub"
+auth = "Awa"
+descript = "Kavita Library Hub: TOS-authenticated gateway, access audit and webhook event bridge for Kavita. Normalizes library, series, chapter, scan, reading list, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/kavita-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
