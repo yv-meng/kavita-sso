@@ -1,0 +1,22 @@
+[Unit]
+Description=Kavita Library Hub
+After=network.target
+
+[Service]
+Type=simple
+User=kavita-sso
+Group=kavita-sso
+ExecStart=/usr/local/kavita-sso/bin/kavita-sso
+Environment=DATA_DIR=/usr/local/kavita-sso/data
+MemoryMax=256M
+CPUQuota=50%
+LimitNOFILE=65536
+LimitNPROC=128
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/usr/local/kavita-sso/data /usr/local/kavita-sso/logs /var/api -/tmp/api
+PrivateDevices=true
+
+[Install]
+WantedBy=multi-user.target
